@@ -1,6 +1,6 @@
-# 🍕 Pizza Sales Analysis | SQL + Power BI Project
+# Pizza Sales Analysis | SQL + Power BI Project
 
-# 📊 Project Overview
+# Project Overview
 This project is an **end-to-end Data Analytics project** built using **SQL and Power BI** to analyze pizza sales data.  
 The goal of this project is to extract **business insights**, calculate **key performance indicators (KPIs)**, and visualize them using an **interactive dashboard**.
 
@@ -10,17 +10,17 @@ This project simulates a **real-world data analyst workflow**:
 - KPI generation
 - Business-focused Power BI dashboard
 
-# 🔗 Live Dashboard
-## ➡️ Power BI Report Link: https://github.com/Tanisha-Kanchan12/Pizza-Sales-Analysis-SQL-PowerBI/blob/main/pizza%20analysis.pbix
+# Live Dashboard
+## Power BI Report Link: https://github.com/Tanisha-Kanchan12/Pizza-Sales-Analysis-SQL-PowerBI/blob/main/pizza%20analysis.pbix
 
-# 🛠 Tools & Technologies Used
+# Tools & Technologies Used
 - **SQL (PostgreSQL / SQL Server style queries)**
 - **Power BI**
 - **Excel (Data Source)**
 - **GitHub (Project Hosting)**
 
 
-# 📂 Dataset Information
+# Dataset Information
 - **Source**: Pizza Sales Dataset (CSV / Excel)
 - **Records**: ~49,000 rows
 - **Key Columns**:
@@ -35,7 +35,7 @@ This project simulates a **real-world data analyst workflow**:
   - `total_price`
 
 
-# 📈 Key Business KPIs
+# Key Business KPIs
 The following KPIs were calculated using SQL:
 
 1. **Total Revenue**
@@ -45,7 +45,7 @@ The following KPIs were calculated using SQL:
 5. **Average Pizzas Per Order**
 
 
-# 📊 Analytical Insights
+# Analytical Insights
  ## 🔹 Order Analysis
 - Orders by **day of the week**
 - Monthly trend of total orders
@@ -65,7 +65,7 @@ The following KPIs were calculated using SQL:
   - Total orders
 
 
-# 🧠 SQL Analysis
+# SQL Analysis
 All SQL queries used in this project are available in the repository.
 
 Key operations performed:
@@ -79,14 +79,14 @@ Key operations performed:
 📁 **SQL File**: `01_import_data.sql`
 
 
-## 📊 Power BI Dashboard
+## Power BI Dashboard
 The Power BI dashboard provides:
 - KPI cards
 - Category & size-wise sales distribution
 - Best & worst performing pizzas
 - Daily and monthly sales trends
 
-# 📈 Visuals Included
+# Visuals Included
 
 ## KPI Cards
 
@@ -121,7 +121,7 @@ The Power BI dashboard provides:
 - `Dashboard_1.png`
 - `Dashboard_2.png`
 
-# 🧠 Key Insights
+# Key Insights
 ## 🔹 Sales Performance
 
 - Large size pizzas generate the highest revenue
